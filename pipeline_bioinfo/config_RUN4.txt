@@ -1,0 +1,83 @@
+######################################################
+
+### Configuration File for all HybPhaser R scripts ###
+
+######################################################
+
+
+# General settings
+
+path_to_output_folder = "/storage/dorian/RUN4_DIAMOND_HybPhaser_v2/02b_hybphaser/hybphaser_output_folder/"
+fasta_file_with_targets = "/storage/dorian/mega353.fasta"
+targets_file_format = "DNA"
+path_to_namelist = "/storage/dorian/RUN3_DIAMOND_HybPhaser/namelist_noM8421.txt"
+intronerated_contig = "no"
+
+
+###############################
+
+### Part 1:  SNP Assessment ###
+
+###############################
+
+
+name_for_dataset_optimization_subset = ""
+
+# missing data
+
+remove_samples_with_less_than_this_propotion_of_loci_recovered = 0.2
+remove_samples_with_less_than_this_propotion_of_target_sequence_length_recovered = 0.30
+remove_loci_with_less_than_this_propotion_of_samples_recovered = 0.2
+remove_loci_with_less_than_this_propotion_of_target_sequence_length_recovered = 0.25
+
+# Paralogs
+
+remove_loci_for_all_samples_with_more_than_this_mean_proportion_of_SNPs = "outliers"
+file_with_putative_paralogs_to_remove_for_all_samples = ""
+remove_outlier_loci_for_each_sample = "yes"
+
+
+
+##################################
+
+### Part 2:  Clade Association ###
+
+##################################
+
+
+path_to_clade_association_folder = ""
+csv_file_with_clade_reference_names = ""
+path_to_reference_sequences = ""
+path_to_read_files_cladeassociation = ""
+read_type_cladeassociation = ""
+ID_read_pair1 = ""
+ID_read_pair2 = ""
+file_with_samples_included = ""
+
+path_to_bbmap = ""
+no_of_threads_clade_association = "auto"
+run_clade_association_mapping_in_R = "no"
+java_memory_usage_clade_association = ""
+
+
+
+#######################
+
+### Part 3: Phasing ###
+
+#######################
+
+
+path_to_phasing_folder = ""
+csv_file_with_phasing_prep_info = ""
+path_to_read_files_phasing = ""
+read_type_4phasing = "paired-end"
+ID_read_pair1 = "_clean-READ1.fastq"
+ID_read_pair2 = "_clean-READ2.fastq"
+reference_sequence_folder = ""
+folder_for_phased_reads = ""
+folder_for_phasing_stats = ""
+path_to_bbmap_executables = ""
+no_of_threads_phasing = "auto"
+java_memory_usage_phasing = ""
+run_bash_script_in_R = "no"
