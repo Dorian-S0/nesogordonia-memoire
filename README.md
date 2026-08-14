@@ -17,3 +17,5 @@ Les scripts dans `pipeline_bioinfo/external/HybPhaser/` viennent du pipeline Hyb
 > Nauheimer, L., Weigner, N., Joyce, E., Crayn, D., Clarke, C., & Nargar, K. (2021). HybPhaser: A workflow for the detection and phasing of hybrids in target capture data sets. *Applications in Plant Sciences*, 9(7), e11441.
 
 
+
+Les protocoles utilisés et cités dans le mémoire se trouvent ici : `protocoles/references/references_labo.zip`.
